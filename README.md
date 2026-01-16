@@ -25,18 +25,8 @@ The system intelligently routes queries between two vision–language models to 
 
 ## 🧩 System Architecture
 
-Image + Question
-        │
-        ▼
-   ViLT (Fast VQA)
-        │
-        ├── High Confidence → Answer Returned
-        │
-        ▼
-   BLIP (Generative Reasoning + Captioning)
-        │
-        ▼
-     Final Answer + Context
+<img width="421" height="305" alt="image" src="https://github.com/user-attachments/assets/94d9a234-89ca-4690-93d6-5d235a1ea10e" />
+
 
 ## 🛠️ Tech Stack
 
