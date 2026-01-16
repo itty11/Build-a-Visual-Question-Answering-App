@@ -1,0 +1,25 @@
+Upload Image,Ask a question about the image,output,timestamp
+.gradio\flagged\Upload Image\3f8d2a7675d01423f5ec\photo-1474511320723-9a56873867b5.jpg,What animal is in the image?,"### 🧠 Answer (BLIP – Generative Reasoning)
+
+**Answer:** what animal is in the image?
+
+### 🖼️ Image Understanding
+fox
+
+_Low ViLT confidence (0.35) → Used BLIP for richer reasoning_",2026-01-16 08:34:03.404513
+.gradio\flagged\Upload Image\b831d77a1ebd6491a7db\file.avif,How many chairs are in the image?,"### 🧠 Answer (BLIP – Generative Reasoning)
+
+**Answer:** how many chairs are in the image?
+
+### 🖼️ Image Understanding
+white
+
+_Low ViLT confidence (0.52) → Used BLIP for richer reasoning_",2026-01-16 08:44:20.342433
+.gradio\flagged\Upload Image\9807a31e349cb59534e9\new-product-500x500.webp,How many chairs are in the image?,"### 🧠 Answer (BLIP – Generative Reasoning)
+
+**Answer:** how many chairs are in the image?
+
+### 🖼️ Image Understanding
+4
+
+_Low ViLT confidence (0.55) → Used BLIP for richer reasoning_",2026-01-16 08:44:38.685351
